@@ -62,7 +62,7 @@ obj.shiftrows();
 - ##### ```c++ void toyaes::mix_columns()```
 Apply the MixColumns Operation on **state**.
 The MixColumn Matrix for GF(16) is
->  ![MixColumn](https://github.com/theboxahaan/toyAES/tree/master/images/mixcol.png)
+>  ![MixColumn](https://github.com/theboxahaan/toyAES/raw/master/images/mixcol.png)
 ```c++
 /*  Apply the MixColumn operation on state */
 toyaes obj(0x1, 0x2, 0x3, 0x4);
@@ -72,7 +72,7 @@ obj.mix_columns();
 - ##### ```c++ void toyaes::inv_mix_columns()```
 Apply the InverseMixColumns Operation on **state**.
 The InverseMixColumn Matrix for GF(16) is
->  ![InverseMixColumn](https://github.com/theboxahaan/toyAES/tree/master/images/invmixcol.png)
+>  ![InverseMixColumn](https://github.com/theboxahaan/toyAES/raw/master/images/invmixcol.png)
 ```c++
 /*  Apply the InverseMixColumn operation on state */
 toyaes obj(0x1, 0x2, 0x3, 0x4);
