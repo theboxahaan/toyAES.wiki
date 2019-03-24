@@ -7,4 +7,4 @@ I built it basically to see the different cryptanalytic attacks on AES **working
 
 ![Man](https://github.com/theboxahaan/toyAES/raw/master/images/man.png)
 
-> > Kudos to [Jeff Moser](http://www.moserware.com/2009/09/stick-figure-guide-to-advanced.html). Inspirational ... 
+> > Shout out to [Jeff Moser](http://www.moserware.com/2009/09/stick-figure-guide-to-advanced.html) 
